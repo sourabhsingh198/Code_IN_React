@@ -1,0 +1,26 @@
+{
+  "name": "first_react_program",
+  "version": "1.0.0",
+  "description": "starting  my journey of mastering react",
+  "homepage": "https://github.com/sourabhsingh198/Code_IN_React#readme",
+  "bugs": {
+    "url": "https://github.com/sourabhsingh198/Code_IN_React/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sourabhsingh198/Code_IN_React.git"
+  },
+  "license": "ISC",
+  "author": "Sourabh singh",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  }
+}
